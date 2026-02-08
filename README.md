@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 - 💬 Ask me about C#/.NET, REST APIs, Vue.js DataTables, CI/CD pipelines, Azure services.
 - 📫 How to reach me: GitHub or LinkedIn messages.
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: Software developer since 2017 with experience in FinTech, E-Commerce, Pharma, and Logistics — I own two motorcycles, enjoy music through IEMs and headphones, run a custom PC setup, occasionally play games, mostly wear black, and I’m an ISTJ Virgo who prefers machine-based workouts.
+- ⚡ Fun fact: Software developer since 2017 with experience in FinTech, E-Commerce, Pharma, and Logistics - I own two motorcycles, enjoy music through IEMs and headphones, run a custom PC setup, occasionally play games, mostly wear black, and I’m an ISTJ Virgo who prefers machine-based workouts.
 
 ## 🌐 Socials:
 
